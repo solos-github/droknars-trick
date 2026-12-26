@@ -1,2 +1,62 @@
-# droknars-trick
-a custom quest for the game guild wars reforged
+# Droknars Trick
+
+A short story plugin for [GWToolbox++](https://github.com/gwdevhub/GWToolboxpp). Meet Droknar, the dwarf smith, and learn his trick: giving your weapons and miniatures a new look.
+
+All changes are **client-side only**. Other players see your normal gear.
+
+## Features
+
+- A small quest with its own dialogs, quest log entry and on-screen quest widget
+- Droknar as an additional NPC
+- New skins for your equipped weapons:
+
+| Skin | Weapon type |
+| --- | --- |
+| Lightning Shield | Shield |
+| Hylian Shield | Shield |
+| Ember Spear | Spear |
+| Windsong | Sword |
+| Master Sword | Sword |
+| Midnight Daggers | Daggers |
+| Dragon Bow | Bow |
+| Herd Staff | Staff |
+
+- New looks for your miniature: Man, Granny or Gollum
+- Expert mode to adjust size, position, orientation, glow and inventory icon
+- English, German, French, Spanish and Italian (follows your Guild Wars language)
+
+## Installation
+
+1. Install GWToolbox++.
+2. Download `droknars-trick.dll` from the [latest release](https://github.com/solos-github/droknars-trick/releases/latest).
+3. Copy it to `Documents\GWToolboxpp\<YOUR-PC-NAME>\plugins\`.
+4. In game, open the Toolbox settings, go to **Plugins** and load **Droknars Trick**.
+
+## How to play
+
+1. Travel to **Droknar's Forge** and talk to Droknar.
+2. Accept the quest.
+3. Equip the weapon you want to change.
+4. Meet Droknar in **Talus Chute** and pick a skin.
+
+To change a miniature, unpack it first, then ask Droknar whether he can do more than weapons.
+
+You can return to Talus Chute at any time to change or restore a look.
+
+
+
+## Updates
+
+The plugin checks GitHub for a new release on start and tells you in chat. Open the plugin settings and click **Update now**, then reload the plugin or restart the game. The check can be turned off in the same place.
+
+## Feedback
+
+Found a bug or have an idea? [Open an issue](https://github.com/solos-github/droknars-trick/issues).
+
+## Credits
+
+- Parts of the model and icon reading code are based on [GuildWarsMapBrowser](https://github.com/Jonathan-Greve/GuildWarsMapBrowser), Copyright (c) 2023 Jonathan Bjørn Greve.
+
+## Disclaimer
+
+This is an unofficial fan project. It is not affiliated with or endorsed by ArenaNet or NCSoft. Guild Wars is a trademark of NCSoft Corporation. Use at your own risk.
