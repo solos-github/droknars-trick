@@ -29,7 +29,7 @@ https://youtu.be/v9X6mfWDTAc
 | Shield | Lightning Shield, Hylian Shield, Turtle Shell |
 | Focus | Coffee Cup, Mursaat Eye |
 
-- New looks for your miniature: Man, Granny or Gollum
+- New looks for your miniature: Man, Granny, Gollum, Orc-Shaman
 - Expert mode to adjust size, position, orientation, glow and inventory icon
 - English, German, French, Spanish and Italian (follows your Guild Wars language)
 
