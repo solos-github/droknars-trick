@@ -10,16 +10,20 @@ All changes are **client-side only**. Other players see your normal gear.
 - Droknar as an additional NPC
 - New skins for your equipped weapons:
 
-| Skin | Weapon type |
+
+| Weapon type | Skins |
 | --- | --- |
-| Lightning Shield | Shield |
-| Hylian Shield | Shield |
-| Ember Spear | Spear |
-| Windsong | Sword |
-| Master Sword | Sword |
-| Midnight Daggers | Daggers |
-| Dragon Bow | Bow |
-| Herd Staff | Staff |
+| Sword | Windsong, Master Sword |
+| Axe | Inferno Axe, Ectoplasm Axe |
+| Hammer | Voidforged Maul, Anvil Wrath |
+| Scythe | Violet Reaper, Bone Harvest |
+| Daggers | Midnight Daggers |
+| Spear | Ember Spear |
+| Bow | Dragon Bow, Emerald Bow |
+| Staff | Herd Staff, Phoenix Staff |
+| Wand | Voidcaller Scepter, Phoenix Wand |
+| Shield | Lightning Shield, Hylian Shield, Turtle Shell |
+| Focus | Coffee Cup, Mursaat Eye |
 
 - New looks for your miniature: Man, Granny or Gollum
 - Expert mode to adjust size, position, orientation, glow and inventory icon
