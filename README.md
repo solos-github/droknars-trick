@@ -4,6 +4,10 @@ A short story plugin for [GWToolbox++](https://github.com/gwdevhub/GWToolboxpp).
 
 All changes are **client-side only**. Other players see your normal gear.
 
+
+See my video that shows how it works:
+https://youtu.be/v9X6mfWDTAc
+
 ## Features
 
 - A small quest with its own dialogs, quest log entry and on-screen quest widget
