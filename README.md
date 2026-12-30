@@ -40,6 +40,7 @@ https://youtu.be/v9X6mfWDTAc
 <img width="772" height="765" alt="anvil wrath" src="https://github.com/user-attachments/assets/52b39746-ee91-462e-b006-15b36467a7b7" />
 
 <img width="772" height="765" alt="ectoplasma axe" src="https://github.com/user-attachments/assets/bb2d5928-3d31-4350-b900-c23bc151678b" />
+here you see that the weapon was not yet aligned perfectly using expertmode
 
 
 ## Installation
