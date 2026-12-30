@@ -47,7 +47,17 @@ To change a miniature, unpack it first, then ask Droknar whether he can do more 
 
 You can return to Talus Chute at any time to change or restore a look.
 
+## Adjust the original
 
+You like your weapon but not how it sits? Keep its look and change only the fit.
+
+1. Equip the weapon and talk to Droknar in **Talus Chute**.
+2. Pick the weapon type, then **Adjust the original**.
+3. Stand still while Droknar works. The sliders open afterwards.
+
+You can change size, position, orientation, mirroring and swap width and height. Glow and inventory icon stay as they are, and particle effects may not move with the weapon. **Start over** resets the sliders, **Its original look** removes the change.
+
+If the weapon already has a new skin, choosing this option replaces the skin with the adjusted original.
 
 ## Updates
 
