@@ -33,6 +33,15 @@ https://youtu.be/v9X6mfWDTAc
 - Expert mode to adjust size, position, orientation, glow and inventory icon
 - English, German, French, Spanish and Italian (follows your Guild Wars language)
 
+## Screenshots
+
+<img width="915" height="765" alt="Orc Shaman" src="https://github.com/user-attachments/assets/cf9cee82-68b8-43ed-8a79-b4b6d7de38e3" />
+
+<img width="772" height="765" alt="anvil wrath" src="https://github.com/user-attachments/assets/52b39746-ee91-462e-b006-15b36467a7b7" />
+
+<img width="772" height="765" alt="ectoplasma axe" src="https://github.com/user-attachments/assets/bb2d5928-3d31-4350-b900-c23bc151678b" />
+
+
 ## Installation
 
 1. Install GWToolbox++.
